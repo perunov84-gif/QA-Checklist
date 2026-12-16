@@ -11,7 +11,7 @@ import {
 import { ChecklistContext } from '../context/ChecklistContext';
 
 export default function ChecklistResultScreen({ navigation }) {
-  const { activeChecklistId, saveChecklist, loadChecklist } =
+  const { activeChecklistId, saveChecklist } =
     useContext(ChecklistContext);
 
   const [template, setTemplate] = useState(null);
@@ -22,14 +22,15 @@ export default function ChecklistResultScreen({ navigation }) {
       return;
     }
 
-    // Динамический импорт шаблона по ID
-    try {
-      const tpl = require(`../data/checklist-templates/${activeChecklistId}.json`);
-      setTemplate(tpl);
-      setCheckedItems(new Set());
-    } catch {
+    // Metro требует статический путь к каждому включённому шаблону.
+    const tpl = require('../data/checklist-templates/web_spa_basic.json');
+    if (tpl.id !== activeChecklistId) {
+      setTemplate(null);
       Alert.alert('Ошибка', `Шаблон "${activeChecklistId}" не найден`);
+      return;
     }
+    setTemplate(tpl);
+    setCheckedItems(new Set());
   }, [activeChecklistId]);
 
   function toggleItem(itemId) {

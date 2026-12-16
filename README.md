@@ -54,3 +54,9 @@ qa-checklist-assistant/
 └── README.md
 
 Для debug-сборки Android Gradle Plugin создаёт локальный ключ. Release собирается без подписи. Для распространения настройте собственную подпись вне репозитория.
+
+## Проверка зависимостей
+
+Используйте Node.js 22.11 или новее. Установите версии из lock-файла командой `npm ci`. Запустите `npm audit`, `npm run lint`, `npx tsc --noEmit` и `npm test -- --runInBand`.
+
+Для iOS нужны macOS, Xcode, Ruby 3.1 или новее и Bundler. Из корня выполните `bundle install`, затем в каталоге `ios` выполните `bundle exec pod install`. CocoaPods Core требует ActiveSupport ниже 8. Не подставляйте непроверенные внешние данные в конфигурацию сборки.
