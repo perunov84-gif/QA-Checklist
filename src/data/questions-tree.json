@@ -1,0 +1,186 @@
+{
+  "rootId": "root",
+  "nodes": {
+    "root": {
+      "id": "root",
+      "type": "question",
+      "text": "Что тестируем?",
+      "options": [
+        { "label": "🌐  Web-приложение", "nextId": "web_type" },
+        { "label": "📱  Мобильное приложение", "nextId": "mobile_platform" },
+        { "label": "🖥  Frontend (компоненты / UI)", "nextId": "frontend_area" },
+        { "label": "⚙️  Backend / API", "nextId": "backend_area" }
+      ],
+      "checklistId": null
+    },
+
+    "web_type": {
+      "id": "web_type",
+      "type": "question",
+      "text": "Какой тип Web-приложения?",
+      "options": [
+        { "label": "SPA (React, Vue, Angular…)", "nextId": "result_web_spa" },
+        { "label": "SSR / MPA (Next.js, Nuxt…)", "nextId": "result_web_ssr" },
+        { "label": "PWA (Progressive Web App)", "nextId": "result_web_pwa" },
+        { "label": "Статический сайт / лендинг", "nextId": "result_web_static" }
+      ],
+      "checklistId": null
+    },
+
+    "mobile_platform": {
+      "id": "mobile_platform",
+      "type": "question",
+      "text": "Платформа?",
+      "options": [
+        { "label": "iOS", "nextId": "mobile_ios_type" },
+        { "label": "Android", "nextId": "result_mobile_android" },
+        { "label": "React Native / Flutter (кроссплатформа)", "nextId": "result_mobile_rn" }
+      ],
+      "checklistId": null
+    },
+
+    "mobile_ios_type": {
+      "id": "mobile_ios_type",
+      "type": "question",
+      "text": "Тип iOS-приложения?",
+      "options": [
+        { "label": "Native Swift / Obj-C", "nextId": "result_mobile_ios_native" },
+        { "label": "React Native", "nextId": "result_mobile_rn" },
+        { "label": "Flutter", "nextId": "result_mobile_rn" }
+      ],
+      "checklistId": null
+    },
+
+    "frontend_area": {
+      "id": "frontend_area",
+      "type": "question",
+      "text": "Что именно тестируем на Frontend?",
+      "options": [
+        { "label": "UI / Верстка / Адаптивность", "nextId": "result_frontend_ui" },
+        { "label": "Формы и валидация", "nextId": "result_frontend_forms" },
+        { "label": "Интеграция с API", "nextId": "result_frontend_api" },
+        { "label": "Навигация и роутинг", "nextId": "result_frontend_routing" }
+      ],
+      "checklistId": null
+    },
+
+    "backend_area": {
+      "id": "backend_area",
+      "type": "question",
+      "text": "Что тестируем на Backend?",
+      "options": [
+        { "label": "REST API", "nextId": "result_backend_rest" },
+        { "label": "GraphQL API", "nextId": "result_backend_graphql" },
+        { "label": "База данных / миграции", "nextId": "result_backend_db" },
+        { "label": "Аутентификация / Авторизация", "nextId": "result_backend_auth" }
+      ],
+      "checklistId": null
+    },
+
+    "result_web_spa": {
+      "id": "result_web_spa",
+      "type": "result",
+      "text": "Чек-лист: Web SPA",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_web_ssr": {
+      "id": "result_web_ssr",
+      "type": "result",
+      "text": "Чек-лист: Web SSR/MPA",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_web_pwa": {
+      "id": "result_web_pwa",
+      "type": "result",
+      "text": "Чек-лист: PWA",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_web_static": {
+      "id": "result_web_static",
+      "type": "result",
+      "text": "Чек-лист: Статический сайт",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_mobile_android": {
+      "id": "result_mobile_android",
+      "type": "result",
+      "text": "Чек-лист: Mobile Android",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_mobile_ios_native": {
+      "id": "result_mobile_ios_native",
+      "type": "result",
+      "text": "Чек-лист: Mobile iOS Native",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_mobile_rn": {
+      "id": "result_mobile_rn",
+      "type": "result",
+      "text": "Чек-лист: React Native",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_frontend_ui": {
+      "id": "result_frontend_ui",
+      "type": "result",
+      "text": "Чек-лист: Frontend UI",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_frontend_forms": {
+      "id": "result_frontend_forms",
+      "type": "result",
+      "text": "Чек-лист: Frontend Forms",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_frontend_api": {
+      "id": "result_frontend_api",
+      "type": "result",
+      "text": "Чек-лист: Frontend API Integration",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_frontend_routing": {
+      "id": "result_frontend_routing",
+      "type": "result",
+      "text": "Чек-лист: Frontend Routing",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_backend_rest": {
+      "id": "result_backend_rest",
+      "type": "result",
+      "text": "Чек-лист: Backend REST API",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_backend_graphql": {
+      "id": "result_backend_graphql",
+      "type": "result",
+      "text": "Чек-лист: Backend GraphQL",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_backend_db": {
+      "id": "result_backend_db",
+      "type": "result",
+      "text": "Чек-лист: Backend Database",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    },
+    "result_backend_auth": {
+      "id": "result_backend_auth",
+      "type": "result",
+      "text": "Чек-лист: Backend Auth",
+      "options": [],
+      "checklistId": "web_spa_basic"
+    }
+  }
+}
